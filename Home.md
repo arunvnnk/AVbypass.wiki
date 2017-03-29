@@ -28,7 +28,7 @@ This option proved to be very useful. Even with admin privileges I was not able 
 
 **Delivery options**
 
-[wmiexec from impacket](https://github.com/CoreSecurity/impacket/blob/impacket_0_9_13/examples/wmiexec.py)
+[wmiexec from impacket](https://github.com/CoreSecurity/impacket/blob/impacket_0_9_13/examples/wmiexec.py)  
 Great tool that can be used to upload the exe from the attacker's machine and also run it. Setup a corresponding msf listener on your machine.
 
 or
