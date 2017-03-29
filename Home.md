@@ -15,7 +15,7 @@ The idea was to modify that script such that the exe that is generated should ru
 - Add template.cs from the source code to project.
 - Modify the byte variable to add the shellcode generated from msfvenom.
 
-Not all shellcodes run properly; (i tested with "windows/x64/shell_reverse_tcp" and "windows/x64/meterpreter/reverse_https" and they work; reverse_tcp seems to crash;). 
+Not all shellcodes run properly; (i tested with "windows/x64/shell_reverse_tcp" and "windows/x64/meterpreter/reverse_https" and they work; reverse_tcp is crashing). 
  
 **To Build**  
 Goto project properties->Application and select the .Net Framework version. If the framework version is the latest, then it might not work on all windows machines. So select the lowest possible framework.
