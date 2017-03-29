@@ -29,11 +29,11 @@ This option proved to be very useful. Even with admin privileges I was not able 
 **Delivery options**
 
 [wmiexec from impacket](https://github.com/CoreSecurity/impacket/blob/impacket_0_9_13/examples/wmiexec.py)
-Great tool that can be used to upload the exe from the attacker's machine and also run it.
+Great tool that can be used to upload the exe from the attacker's machine and also run it. Setup a corresponding msf listener on your machine.
 
 or
 
-MSF psexec module by using `set EXE::CUSTOM` option. (set it to the location of the exe). One should also remember to do set target 2. So that psexec tries for the old upload and execute option rather than the powershell option. (remember powershell invocations were completely blocked by the AV)
+MSF psexec module by using `set EXE::CUSTOM` option. (set it to the location of the exe). One should also remember to do set target 2. So that psexec tries for the old upload and execute option rather than the powershell option. (remember powershell invocations were being completely blocked by the AV). This method was not very reliable as the shell was getting closed often.
 
 ### Option 2  
 I have not tested this method in detail. One can use the gmcs command (based on the mono engine) on kali to compile the c# code to an exe. I could not figure out a way to specify the privileges 
