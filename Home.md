@@ -9,7 +9,8 @@ The idea was to modify that script such that the exe that is generated should ru
 
 ## To Generate Payload
 
-### Option 1 (and most reliable)  
+### Option 1 
+(and most reliable)  
 - Create an empty new project on Visual Studio (Community Edition would do)
 - Add template.cs from the source code to project.
 - Modify the byte variable to add the shellcode generated from msfvenom.
