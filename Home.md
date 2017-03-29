@@ -5,9 +5,15 @@ Veil-Framework's exes were also getting detected.
 
 This method is based on subtee's [csharp script](https://gist.github.com/subTee/408d980d88515a539672)
 
-The idea was to modify that script such that the exe that is generated should run on a double-click or can be invoked remotely without the use of csc.exe or InstallUtil.exe.
+The idea was to modify that script such that the exe that is generated should run on a double-click or it can be invoked remotely without the use of csc.exe or InstallUtil.exe.
 
-### To Run
+### To Generate Payload
 
+**Option 1** (and most reliable)  
+1. Create an empty new project on Visual Studio (Community Edition would do)
+2. Add template.cs from the source code to project.
+3. Modify the byte variable to add the shellcode generated from msfvenom.
+
+Not all shellcodes run properly; (i tested with "windows/x64/shell_reverse_tcp" and "windows/x64/meterpreter/reverse_https"; reverse_tcp seems to crash). 
  
 
