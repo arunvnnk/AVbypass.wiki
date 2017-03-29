@@ -15,7 +15,13 @@ The idea was to modify that script such that the exe that is generated should ru
 - Add template.cs from the source code to project.
 - Modify the byte variable to add the shellcode generated from msfvenom.
 
-Not all shellcodes run properly; (i tested with "windows/x64/shell_reverse_tcp" and "windows/x64/meterpreter/reverse_https"; reverse_tcp seems to crash). 
+Not all shellcodes run properly; (i tested with "windows/x64/shell_reverse_tcp" and "windows/x64/meterpreter/reverse_https" and they work; reverse_tcp seems to crash;). 
  
+**To Build**
+Goto project properties->Application and select the .Net Framework version. If the framework version is the latest, then it might not work on all windows machines. So select the lowest possible framework.
  [[images/buildoptions1.png]]
 
+
+Goto project properties->Build and enable the option "allow unsafe code". When this was not enabled, the exe was crashing. (probably because of the memory copy operations; have to investigate further on the reasons)
+
+[[images/buildoptions2.png]]
