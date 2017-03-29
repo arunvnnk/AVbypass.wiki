@@ -23,4 +23,5 @@ Goto project properties->Application and select the .Net Framework version. If t
 Goto project properties->Build and enable the option "allow unsafe code". When this was not enabled, the exe was crashing. (probably because of the memory copy operations; have to investigate further on the reasons)
 [[images/buildoptions2.png]]
 On the project folder, by default at C:\Users\username\Documents\Visual Studio 2017\Projects\ProjectName\ProjectName\Properties, there is an app.manifest file. Modify that as per the screenshot.
-[[images/buildoptions3.png]] 
+[[images/buildoptions3.png]]
+This option proved to be very useful. Even with admin privileges I was not able to use getsystem on meterpreter to get system privileges. After changing the manifest file, the file ran with maximum privileges from the command shell (something like wmiexec.py can be used to deliver and run the exe).
