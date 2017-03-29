@@ -21,6 +21,6 @@ Not all shellcodes run properly; (i tested with "windows/x64/shell_reverse_tcp" 
 Goto project properties->Application and select the .Net Framework version. If the framework version is the latest, then it might not work on all windows machines. So select the lowest possible framework.
  [[images/buildoptions1.png]]
 Goto project properties->Build and enable the option "allow unsafe code". When this was not enabled, the exe was crashing. (probably because of the memory copy operations; have to investigate further on the reasons)
-[[images/buildoptions2.png]]  
+[[images/buildoptions2.png]]
 On the project folder, by default at C:\Users\username\Documents\Visual Studio 2017\Projects\ProjectName\ProjectName\Properties, there is an app.manifest file. Modify that as per the screenshot.
 [[images/buildoptions3.png]] 
