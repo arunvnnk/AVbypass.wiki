@@ -17,5 +17,5 @@ The idea was to modify that script such that the exe that is generated should ru
 
 Not all shellcodes run properly; (i tested with "windows/x64/shell_reverse_tcp" and "windows/x64/meterpreter/reverse_https"; reverse_tcp seems to crash). 
  
- 
+ [[images/buildoptions1.png]]
 
