@@ -33,6 +33,9 @@ Great tool that can be used to upload the exe from the attacker's machine and al
 
 or
 
-MSF psexec module by using set EXE::CUSTOM option. (set it to the location of the exe). One should also remember to do set target 2. So that psexec tries for the old upload and execute option rather than the powershell option. (remember powershell invocations were completely blocked by the AV)
+MSF psexec module by using `set EXE::CUSTOM` option. (set it to the location of the exe). One should also remember to do set target 2. So that psexec tries for the old upload and execute option rather than the powershell option. (remember powershell invocations were completely blocked by the AV)
 
+### Option 2  
+I have not tested this method in detail. One can use the gmcs command (based on the mono engine) on kali to compile the c# code to an exe. I could not figure out a way to specify the privileges 
 
+Use the command `gmcs -unsafe -out:avbmet.exe sourcemet.cs` 
