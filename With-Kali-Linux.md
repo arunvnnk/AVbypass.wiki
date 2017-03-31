@@ -15,6 +15,6 @@ Great tool that can be used to upload the exe from the attacker's machine and al
 
 or
 
-MSF psexec module by using `set EXE::CUSTOM option`. (set it to the location of the exe). One should also remember to do set target 2. So that psexec tries for the old upload and execute option rather than the powershell option. (remember powershell invocations were being completely blocked by the AV). This method was not very reliable as the shell was getting closed often.
+MSF psexec module by using `set EXE::CUSTOM option`. (set it to the location of the exe). One should also remember to do `set target 2`. So that psexec tries for the old upload and execute option rather than the powershell option. (remember powershell invocations were being completely blocked by the AV). This method was not very reliable as the shell was getting closed often.
 
 psexec.py was being detected as malicious.
