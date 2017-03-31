@@ -6,4 +6,4 @@ Take the Python script (generate_payload.py) and run it on Kali linux 2 by speci
 
 The script defaults to generate the msf shellcode for (windows/x64/meterpreter/reverse_https) on the port 8443. You can try and modify the script to use the payload of your choice.
 
-This method gets past more AVs than when the shellcode is simply copied to the Csharp script
+This method gets past more AVs than when the shellcode is simply copied to the Csharp script and built into an exe.
